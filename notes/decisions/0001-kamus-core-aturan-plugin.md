@@ -1,7 +1,7 @@
 # 0001: Ejaan lewat kamus pemeriksa bawaan, aturan lewat plugin
 
 - **Tanggal:** 2026-12-21
-- **Status:** Berlaku (dipilih Claude, belum ditinjau pengguna)
+- **Status:** Berlaku
 
 ## Konteks
 
