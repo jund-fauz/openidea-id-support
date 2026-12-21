@@ -1,0 +1,30 @@
+id = "jund-fauz.id-support"
+name = "Bahasa Indonesia"
+version = "0.1.0"
+description = "Koreksi bahasa Indonesia: kamus untuk pemeriksa ejaan bawaan, kata tidak baku (aktifitas → aktivitas), dan penulisan di/ke (dirumah → di rumah, di gunakan → digunakan), dengan perbaikan cepat."
+authors = ["jund-fauz"]
+license = "LGPL-3.0-only"
+change-notes = "0.1.0: rilis pertama."
+categories = ["linters"]
+engines.openidea = "^1.3"
+wasm = "dist/plugin.wasm"
+# Sekali per start: menulis kamus ke folder data plugin.
+activation = ["on-startup-finished"]
+
+[capabilities]
+required = ["storage"]
+# Hanya untuk "Salin Path Kamus".
+optional = ["clipboard"]
+
+[[contributes.providers]]
+kinds = ["diagnostics", "code-actions"]
+languages = ["*"]
+
+[[contributes.commands]]
+id = "copy-dictionary-path"
+title = "Bahasa Indonesia: Salin Path Kamus"
+category = "Bahasa Indonesia"
+
+[contributes.settings]
+schema = "settings.schema.json"
+title = "Bahasa Indonesia"

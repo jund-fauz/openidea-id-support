@@ -1,0 +1,6 @@
+# Dua kata yang seharusnya serangkai = bentuk baku. Kata pertama paling panjang 9 huruf.
+antar muka = antarmuka
+bagaimana pun = bagaimanapun
+meski pun = meskipun
+non aktif = nonaktif
+walau pun = walaupun

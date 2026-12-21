@@ -1,0 +1,24 @@
+{
+  "properties": {
+    "nonStandardWords": {
+      "type": "boolean",
+      "title": "Periksa kata tidak baku (aktifitas → aktivitas)",
+      "default": true
+    },
+    "prepositions": {
+      "type": "boolean",
+      "title": "Periksa penulisan di/ke dan kata berulang (dirumah → di rumah)",
+      "default": true
+    },
+    "code": {
+      "type": "boolean",
+      "title": "Periksa juga komentar dan string di dalam kode",
+      "default": true
+    },
+    "ignoredWords": {
+      "type": "string",
+      "title": "Kata yang diabaikan (pisahkan dengan koma)",
+      "default": ""
+    }
+  }
+}

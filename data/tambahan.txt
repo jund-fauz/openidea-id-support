@@ -1,0 +1,10 @@
+# Kata sah yang belum dikenal kamus asli, dipisah spasi. Bentuk -nya dikenali otomatis.
+# Jangan masukkan kata yang bisa dibentuk kamus (dicek oleh tes).
+ketidakcocokan ketidakhadiran ketidakmampuan ketidakpastian ketidaksesuaian ketidaktahuan
+diulang diurutkan disetel terlama
+diblokir pemblokiran dienkripsi terenkripsi mendekripsi didekripsi
+diindeks mengindeks diinstal menginstal terinstal penginstalan
+diklik mengklik mengeklik dikonfigurasi dikonfirmasi divalidasi memvalidasi tervalidasi terverifikasi
+dinonaktifkan mengotorisasi diotorisasi memigrasikan dimigrasikan
+terkoneksi tersinkron tersinkronisasi pengunggahan unggahan
+kustom pemrogram pemroses rekursif relasional skalabilitas transaksional
