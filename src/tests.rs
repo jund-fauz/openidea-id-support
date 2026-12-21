@@ -173,15 +173,12 @@ fn extra_words_are_needed() {
 /// Bentuk baku tidak ditandai lagi oleh daftar sendiri, dan tidak ada kata Inggris.
 #[test]
 fn word_lists_are_consistent() {
-    let english: HashSet<&str> = include_str!("../../../src/crates/ide-spell/src/dict/en_US.dic")
-        .lines()
-        .filter_map(|l| l.split('/').next())
-        .collect();
+    let english = ide_spell::Speller::default();
     let mut seen = HashSet::new();
     for (bad, good) in rules::entries(rules::NON_STANDARD).chain(rules::entries(rules::PREPOSITIONS)) {
         assert_eq!(bad, bad.to_lowercase());
         assert!(seen.insert(bad), "ganda: {bad}");
-        assert!(!english.contains(bad), "kata Inggris: {bad}");
+        assert!(!english.is_correct(bad), "kata Inggris: {bad}");
         assert_eq!(fixes("plaintext", good), Vec::<String>::new(), "{bad} = {good}");
     }
 }

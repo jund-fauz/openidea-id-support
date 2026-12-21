@@ -32,8 +32,8 @@ openidea-plugin build         # dist/plugin.wasm + check
 openidea-plugin pack .        # paket .oiplugin
 ```
 
-Daftar kata ada di `data/*.txt`; aturan pengisiannya tertulis di baris pertama tiap berkas. SDK dipakai dari
-checkout OpenIDEA di `../../src`.
+Daftar kata ada di `data/*.txt`; aturan pengisiannya tertulis di baris pertama tiap berkas. SDK diambil
+dari tag OpenIDEA di `Cargo.toml`; ganti tag-nya untuk memakai API yang lebih baru.
 
 ## Lisensi
 
