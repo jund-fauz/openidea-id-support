@@ -12,4 +12,5 @@ Indeks semua catatan di folder ini. Perbarui setiap menambah file.
 
 ## Jurnal
 
+- [2026-12-22](journal/2026-12-22.md): rilis publik 0.1.1
 - [2026-12-21](journal/2026-12-21.md)
